@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>让 AI 带我上手 · Kink Jar</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(#fff7ef,#fae6ec);color:#593143;font:16px/1.7 system-ui,sans-serif;min-height:100vh}main{max-width:510px;margin:auto;padding:20px 18px 44px}nav,footer{display:flex;justify-content:space-between;align-items:center;gap:12px}a,button{color:#872f51;font:inherit;cursor:pointer;text-underline-offset:4px}nav button{border:0;background:none;padding:8px}article{margin:20px 0;padding:24px clamp(16px,5vw,34px);border-radius:26px;text-align:center;background:#fffdf9;border:1px solid #e7bfbb;box-shadow:0 12px 35px #82384b10}small{letter-spacing:.24em;color:#985240}h1{font:normal clamp(24px,6vw,31px)/1.35 Georgia,serif;margin:6px 0 14px}p{text-align:left;margin:12px 0 20px}.action{display:block;border-radius:15px;width:100%;border:1px solid #a94a67;padding:12px;text-decoration:none;margin:10px 0;font-weight:600}#copy{background:#913354;color:white}#copy:disabled{opacity:.65}summary{cursor:pointer;padding:10px}textarea{width:100%;font:15px/1.5 system-ui;height:220px;border:1px solid #dec1be;border-radius:12px;padding:10px;color:inherit}aside,footer,#msg{font-size:14px}aside{margin:0 8px 24px}#msg{color:#80304b}nav,footer{flex-wrap:wrap}
+</style>
+<main>
+<nav><a href="./" id="back">‹ 直接打开罐子</a><button id="lang">English</button></nav>
+<article>
+<small>✦　KINK JAR　✦</small>
+<h1 id="title">让 AI 带我上手</h1>
+<p id="intro">复制下面的说明，粘贴给你的编程 AI。它会先带你打开罐子，再按你的设备教你怎么下载、修改和使用。</p>
+<button class="action" id="copy" disabled>复制给编程 AI 的说明</button>
+<div id="msg" role="status"></div>
+<a href="Kink-Jar.txt" download="Kink-Jar.txt" class="action" id="file">下载说明 TXT</a>
+<details id="details"><summary id="see">查看完整说明</summary><textarea readonly aria-label="Kink Jar AI guide" id="text"></textarea></details>
+</article>
+<aside id="tip">选一种方式就好。如果 AI 只做了摘要，回它一句「带我开罐」。请保管好自己的日记、备份和 API 密钥，不用发给 AI。</aside>
+<footer><a id="source" href="https://github.com/st1054439Anxi/Kink-Jar-Sisters/archive/refs/heads/main.zip">完整源码 ZIP</a><a href="https://github.com/st1054439Anxi/Kink-Jar-Sisters">Kink Jar by ANXI</a></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const words={back:'‹ Open Kink Jar',lang:'中文',title:'Let AI guide you',intro:'Copy the guide into a chat with your coding assistant. It will help you open the jar, download it, make changes and try it on your device.',copy:'Copy guide for AI',file:'Download guide as TXT',see:'Read the full guide',tip:'Choose either option. If your AI just summarizes the file, say “Walk me through setup.” Keep diaries, backups and API keys private.',source:'Full source ZIP'};
+const cn=Object.fromEntries(Object.keys(words).map(k=>[k,$(k).textContent]));
+let en=new URLSearchParams(location.search).get('lang')==='en', failed=false;
+function render(){
+ document.documentElement.lang=en?'en':'zh';
+ for(const [k,v] of Object.entries(en?words:cn))$(k).textContent=v;
+ document.title=$('title').textContent+' · Kink Jar';
+ $('msg').textContent=failed?(en?'Use the TXT link below.':'说明暂时没加载出来，请点下方 TXT 链接。'):'';
+}
+$('lang').onclick=()=>{en=!en;render()};render();
+fetch('Kink-Jar.txt',{cache:'no-cache'}).then(async r=>{
+ const t=await r.text();if(!r.ok||!t.startsWith('Kink Jar by ANXI'))throw Error();
+ $('text').value=t;$('file').href=URL.createObjectURL(new Blob([t],{type:'text/plain;charset=utf-8'}));$('copy').disabled=false;
+}).catch(()=>{failed=true;render()});
+$('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText($('text').value);
+ $('msg').textContent=en?'Copied! Paste it into your AI chat.':'已复制，去编程 AI 的对话框粘贴就好。'}
+ catch{$('details').open=true;$('text').focus();$('text').select();$('text').setSelectionRange(0,$('text').value.length);
+ $('msg').textContent=en?'Copy the selected text below or download the TXT.':'请长按下方选中的文字复制，或下载 TXT。'}
+};
+</script></html>

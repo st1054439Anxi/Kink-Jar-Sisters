@@ -1,23 +1,29 @@
 <h1 align="center">Kink Jar by ANXI</h1>
 <p align="center"><strong>互联网姐妹版　✦　Sisters Edition</strong><br>今晚，换你来邀请我。<br><em>Tonight, it’s your turn to ask.</em></p>
 
-<p align="center"><a href="https://github.com/st1054439Anxi/Kink-Jar-Sisters/raw/refs/heads/main/Kink-Jar.txt"><strong>给编程 AI 的 TXT · AI setup guide</strong></a>　✦　<a href="https://github.com/st1054439Anxi/Kink-Jar-Sisters/raw/refs/heads/main/Kink-Jar.html">下载应用 · App</a>　✦　<a href="https://github.com/st1054439Anxi/Kink-Jar-Sisters/archive/refs/heads/main.zip">完整源码 · ZIP</a>　✦　<a href="#english">English</a></p>
+## [🌷 直接打开罐子 · Open Kink Jar](https://st1054439anxi.github.io/Kink-Jar-Sisters/)
+
+手机、电脑点开就能玩。无需下载、注册或 API。建议用 Safari 或 Chrome 打开，收藏和日记只保存在当前浏览器。换浏览器前，请先在「设置 → 本机备份」导出。
+
+## [💌 让 AI 带我上手 · Get help from AI](https://st1054439anxi.github.io/Kink-Jar-Sisters/guide.html)
+
+点进去复制说明，粘贴给编程 AI，或把 [Kink-Jar.txt](https://st1054439anxi.github.io/Kink-Jar-Sisters/Kink-Jar.txt) 发给它。告诉它你想在哪儿用、想改什么，它会一步步带你下载、修改和使用。**不用发聊天记录、个人备份或密钥。**
+
+[English](#english) · [电脑离线版和完整源码 ZIP](https://github.com/st1054439Anxi/Kink-Jar-Sisters/archive/refs/heads/main.zip) · [使用指南](开始使用.md)
 
 <p align="center"><img src="home-zh.png" width="310" alt="灵感罐首页">　<img src="home-en.png" width="310" alt="The jar in English"></p>
 
-## 第一次用？发一个文件就好
+### 第一次打开
 
-**[下载 Kink-Jar.txt](https://github.com/st1054439Anxi/Kink-Jar-Sisters/raw/refs/heads/main/Kink-Jar.txt)**，直接发给编程 AI。它会先了解你的设备，带你打开罐子。若只收到文件摘要，回一句「带我开罐」。浏览器若展示文字，可另存为 TXT 或复制全文。
+填昵称或点「暂时跳过」。跟着「第一封邀请函」走到「收藏假面舞会」，就能保存一个主题、两套预设和六个元素。也可以跳过，去 Play 只写个标题试试。
 
-能联网和处理文件的编程助手可以按教程自行获取本仓库 main 分支的最新版。若它无法访问 GitHub，再把[完整源码 ZIP](https://github.com/st1054439Anxi/Kink-Jar-Sisters/archive/refs/heads/main.zip)发给它。**不要发自己的 JSON 备份、聊天记录或 API 密钥。**
-
-**想自己玩？** [下载 Kink-Jar.html](https://github.com/st1054439Anxi/Kink-Jar-Sisters/raw/refs/heads/main/Kink-Jar.html)，用能运行本地网页的浏览器打开。收藏、抽牌和写日记无需账号或 API。完成「第一封邀请函」后选择「收藏假面舞会」，就有一个主题、两套预设和六个元素。也可以跳过，去 Play 只写个标题试试。
+**需要离线使用？** 电脑下载上面的 ZIP，解压后用浏览器打开 Kink-Jar.html。手机看到一屏代码或 503 时，请回到最上面的「直接打开罐子」。应用内浏览器打不开时，把链接复制到 Safari 或 Chrome。
 
 ### 两种文件，给不同的 AI
 
 | 交给谁 | 发什么 |
 |---|---|
-| AI 伴侣 | 在「陪伴」里挑好灵感，预览并复制小纸条给 TA。[轻量试抽页](https://github.com/st1054439Anxi/Kink-Jar-Sisters/raw/refs/heads/main/Sampler.html) 也只生成伴侣纸条。 |
+| AI 伴侣 | 在「陪伴」里挑好灵感，预览并复制小纸条给 TA。[轻量试抽页](https://st1054439anxi.github.io/Kink-Jar-Sisters/Sampler.html) 也只生成伴侣纸条。 |
 | 编程助手 | [Kink-Jar.txt](Kink-Jar.txt) 是应用外的安装和适配教程，用来取源码、改界面、接模型或对接平台。 |
 
 ### 如果想要一点惊喜
@@ -32,9 +38,11 @@
 
 ## English
 
-**[Download Kink-Jar.txt](https://github.com/st1054439Anxi/Kink-Jar-Sisters/raw/refs/heads/main/Kink-Jar.txt)** and send it to a coding assistant. Say “Walk me through setup” if it only summarizes the file. An assistant with web and file access can fetch the latest main branch itself. If it cannot reach GitHub, attach the [official source ZIP](https://github.com/st1054439Anxi/Kink-Jar-Sisters/archive/refs/heads/main.zip). Never share your backup, chat history or API key.
+**[Open Kink Jar in your browser](https://st1054439anxi.github.io/Kink-Jar-Sisters/)** · No install, account or API needed. Start with the Masquerade tour or add an idea in Play. Use the same browser each time and export your data before switching.
 
-**[Open the offline edition](https://github.com/st1054439Anxi/Kink-Jar-Sisters/raw/refs/heads/main/Kink-Jar.html)** in a browser that supports local HTML. Save the Masquerade after the tour or add your own idea in Play. No account or API is needed to collect ideas, draw cards or write diaries. Notes in Session and the [sampler](https://github.com/st1054439Anxi/Kink-Jar-Sisters/raw/refs/heads/main/Sampler.html) are for your AI companion. The TXT is for your coding assistant.
+**[Let a coding assistant guide you](https://st1054439anxi.github.io/Kink-Jar-Sisters/guide.html?lang=en)** · Copy the instructions or attach the TXT to get step-by-step help downloading, customizing and using the app. If your assistant cannot access GitHub, send the [official source ZIP](https://github.com/st1054439Anxi/Kink-Jar-Sisters/archive/refs/heads/main.zip). Keep private backups, conversations and keys to yourself.
+
+For desktop offline use, extract the ZIP and open Kink-Jar.html. Notes in Session and the [sampler](https://st1054439anxi.github.io/Kink-Jar-Sisters/Sampler.html) are for your companion.
 
 **Smart companion** includes an offline keyword demo. For real ranking, set JAR_ENDPOINT, JAR_MODEL and optional JAR_API_KEY locally, run `node bridge.cjs` with Node 22+ and open http://127.0.0.1:48217/ on that computer. Approved input goes to your chosen service and charges may apply. Standard timed sessions stop when leaving Session.
 

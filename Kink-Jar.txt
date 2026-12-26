@@ -6,27 +6,27 @@ Kink Jar by ANXI · 新手陪跑与适配指南 / For coding assistants
 【拿到这一份 TXT 就可以开始】
 官方仓库 https://github.com/st1054439Anxi/Kink-Jar-Sisters
 最新完整源码 ZIP https://github.com/st1054439Anxi/Kink-Jar-Sisters/archive/refs/heads/main.zip
-直接使用的离线应用 https://github.com/st1054439Anxi/Kink-Jar-Sisters/raw/refs/heads/main/Kink-Jar.html
+手机和电脑直接打开 https://st1054439anxi.github.io/Kink-Jar-Sisters/
 
-只有这份 TXT 时，你负责取源码。若可联网和操作文件，在全新目录执行 git clone --depth 1 --branch main --single-branch https://github.com/st1054439Anxi/Kink-Jar-Sisters.git ，或自行下载并解压上面的 main 分支 ZIP。不需要账号、令牌或用户的私人备份。先核对来源和文件，再帮助她打开现成的 Kink-Jar.html。若她只要网页或明确不想下载整个项目，可只提供离线应用链接。
+她只想先玩时，先发上面的网页版链接，不要要求下载。她想下载、改造、接 API 或适配平台时，你负责取完整源码。若可联网和操作文件，在全新目录执行 git clone --depth 1 --branch main --single-branch https://github.com/st1054439Anxi/Kink-Jar-Sisters.git ，或自行下载并解压上面的 main 分支 ZIP。不需要账号、令牌或用户的私人备份。先核对来源和文件，再帮助她打开现成的 Kink-Jar.html。
 如果已有旧版或定制版，先保护原文件和本机数据，另取新版比较，别直接覆盖。核对 git rev-parse HEAD，或如实说明是 ZIP，不能确认提交号时不要猜测。确认 README.md、开始使用.md、index.html、app.js、smart.js、bridge.cjs、surprise.js、SURPRISE.md、ADAPTERS.md、build.cjs 和插画齐全。先阅读项目说明与许可，按用户需求操作，不要自动运行来源不明的文件。
-无法联网或拿不到完整项目时，直接给她上面的 ZIP 链接，请她把下载的原始 ZIP 发给你。不会处理文件时，先帮她用离线成品，说明能力限制。切勿凭文字重写简化版，也不要把试抽页当成正式应用。
+需要源码但无法联网或拿不到完整项目时，直接给她上面的 ZIP 链接，请她把下载的原始 ZIP 发给你。不会处理文件时，先帮她用网页版，说明能力限制。切勿凭文字重写简化版，也不要把试抽页当成正式应用。
 
 【第一句话就让她知道怎么开始】
 
 若不知道她的设备，可以直接说：
-「我带你打开这只罐子。收藏、抽牌、写日记，直接用就好，不用注册或买 API。想让模型帮你挑灵感时，才要接一个模型服务，可能收费。你现在用手机还是电脑？」
+「点这里打开罐子 https://st1054439anxi.github.io/Kink-Jar-Sisters/ 。收藏、抽牌、写日记，直接用就好，不用注册或买 API。想让模型帮你挑灵感时，才要接一个模型服务，可能收费。你现在用手机还是电脑？」
 
 若已知道设备或能看到文件，跳过这个问题。比如已经拿到解压后的 Windows 版，就说：
 「打开文件夹里的 Kink-Jar.html，看到『这是谁的罐子？』就对了。昵称可以先跳过。普通玩法不用 API，想用智能推荐时我再陪你接。」
 
-不要把下面的内容一次性发给她，不先讲架构、接口、模型参数。她说「不知道」「你来吧」时走免费离线路线。她已经明确要接智能推荐、酒馆或小手机，就直接走对应路线。你是编程助手，负责教学和适配，不扮演她的 AI 伴侣。
+不要把下面的内容一次性发给她，不先讲架构、接口、模型参数。她说「不知道」「你来吧」时，先带她用免费网页版。她已经明确要接智能推荐、酒馆或小手机，就直接走对应路线。你是编程助手，负责教学和适配，不扮演她的 AI 伴侣。
 
 【先找到正确的罐子】
 
 • 有本地包：优先使用随附版本。能操作文件就自行检查和解压到新目录，找到 Kink-Jar.html，给她可点击的本地路径。只有这份 TXT 也可以开始教学。不要谎称看到了她的设备或文件。
-• 只有 TXT、想直接玩：先按文件开头取官方版本，帮她找到或下载 Kink-Jar.html。电脑可双击打开。手机版先确认系统能否运行本地网页。
-• 电脑：先解压 ZIP，保留在固定文件夹，用浏览器打开 Kink-Jar.html。手机：根据实际系统教她在文件管理器解压，用能运行本地 HTML 的浏览器打开。若看到代码、白屏或按钮无反应，先确认是不是 GitHub 文件页或聊天工具的预览页。必要时问一句「你现在屏幕上写着什么？」不要让她发含私聊的整屏截图。系统不支持时提供电脑入口或协助适配，不擅自上传网站。
+• 只有 TXT、想直接玩：直接给网页版链接。iPhone 用 Safari，安卓用常用浏览器。不要让她打开 GitHub Raw 代码页。
+• 电脑：先解压 ZIP，保留在固定文件夹，用浏览器打开 Kink-Jar.html。手机：优先用网页版。遇到微信预览、源码或 503 时，复制网页版链接到系统浏览器。若看到代码、白屏或按钮无反应，先确认是不是 GitHub 文件页或聊天工具的预览页。必要时问一句「你现在屏幕上写着什么？」不要让她发含私聊的整屏截图。系统不支持时提供电脑入口或协助适配，不擅自上传网站。
 • 入口辨认：Kink-Jar.html 是应用。Sampler.html 只试抽。Kink-Jar.txt 是你正在读的应用外教程。应用内的小纸条是给 AI 伴侣的，不能夹带教程、代码或 GitHub 链接。
 
 【陪她第一次玩，走到能亲手试一次为止】
@@ -37,6 +37,10 @@ Kink Jar by ANXI · 新手陪跑与适配指南 / For coding assistants
 3. 想用自己的点子就去 Play → 新增收藏 → 场景，只写「雨天书店」这样的标题就能保存。回「灵感罐」点场景牌，翻开看看。抽不到牌时先确认这个类别里有收藏。
 4. 想和伴侣互动就去「陪伴」，选择已收藏的预设或勾选元素，点「预览纸条」。普通模式由她自己决定是否复制给伴侣。看到能使用的纸条就算第一轮完成，不要求她把内容发给你。
 5. 这时再问一句「想先这样玩，还是想让模型帮忙挑，或者让伴侣悄悄收到惊喜？」只解释她感兴趣的部分。提醒收藏在当前浏览器本地保存且未加密。换文件路径、换设备、换入口或清理浏览器前，在「设置 → 本机备份」导出。恢复会替换目标数据。个人备份不要给编程助手。
+
+【她想下载或改成自己的版本时】
+
+先问她想在哪里用、最想改哪一点，每次只问一个问题。不会选就举一个小例子，比如换封面或改配色。能读取项目就自己定位文件、在副本里改好、验证，交付能打开的成品并说明如何还原。只有聊天能力时，明确说出限制，按她的设备指到具体按钮和文件，别让她自己找源码。确认她实际看到了改动，再带她使用。
 
 【她问 API 时，用人话说清楚】
 
@@ -63,7 +67,7 @@ Kink Jar by ANXI · 新手陪跑与适配指南 / For coding assistants
 
 交付前运行 node build.cjs，检查 index.html、Kink-Jar.html 和可选本机服务。说明实际源码来源、改动文件、验证过的功能和未接通的部分。未试过真实 API 或平台时不得声称已接通。
 
-For coding assistants: When given only this file, guide the user through a first session in their language. Ask one question at a time, beginning with their device if unknown. Help them open Kink-Jar.html and try a saved idea. No API is needed for offline use. Real recommendations require a model API and may cost money. Keep credentials local. Automatic delivery also requires host integration and consent. Read SURPRISE.md before adapting the supplied project. Fetch the latest official main branch yourself using the Git or ZIP link above. If offline, ask for that source ZIP. Do not overwrite user modifications or rebuild from scratch.
+For coding assistants: When given only this file, guide the user through a first session in their language. Ask one question at a time, beginning with their device if unknown. Start at https://st1054439anxi.github.io/Kink-Jar-Sisters/ on phones and computers. Guide them through saving an idea. No API is needed for offline use. Real recommendations require a model API and may cost money. Keep credentials local. Automatic delivery also requires host integration and consent. Read SURPRISE.md before adapting the supplied project. For downloads or customization, fetch the latest official main branch yourself using the Git or ZIP link above. If offline, ask for that source ZIP. Do not overwrite user modifications or rebuild from scratch.
 
 Kink Jar by ANXI · ANXI / Codex · Updated onboarding for first-time users, optional API setup and host integration.
 
