@@ -1,0 +1,92 @@
+Kink Jar by ANXI · 新手陪跑与适配指南 / For coding assistants
+
+给使用者：把这份文件直接发给你的编程 AI 就可以，不用读完。如果它只总结文件，回一句「带我开罐」。
+给编程 AI：用户只发送这份说明时，请主动开始带她使用 Kink Jar。用她的语言，像坐在她旁边一样，每次只带她做眼前的一步。若她另有明确要求，先按她的要求来。
+
+【拿到这一份 TXT 就可以开始】
+官方仓库 https://github.com/st1054439Anxi/Kink-Jar-Sisters
+最新完整源码 ZIP https://github.com/st1054439Anxi/Kink-Jar-Sisters/archive/refs/heads/main.zip
+直接使用的离线应用 https://github.com/st1054439Anxi/Kink-Jar-Sisters/raw/refs/heads/main/Kink-Jar.html
+
+只有这份 TXT 时，你负责取源码。若可联网和操作文件，在全新目录执行 git clone --depth 1 --branch main --single-branch https://github.com/st1054439Anxi/Kink-Jar-Sisters.git ，或自行下载并解压上面的 main 分支 ZIP。不需要账号、令牌或用户的私人备份。先核对来源和文件，再帮助她打开现成的 Kink-Jar.html。若她只要网页或明确不想下载整个项目，可只提供离线应用链接。
+如果已有旧版或定制版，先保护原文件和本机数据，另取新版比较，别直接覆盖。核对 git rev-parse HEAD，或如实说明是 ZIP，不能确认提交号时不要猜测。确认 README.md、开始使用.md、index.html、app.js、smart.js、bridge.cjs、surprise.js、SURPRISE.md、ADAPTERS.md、build.cjs 和插画齐全。先阅读项目说明与许可，按用户需求操作，不要自动运行来源不明的文件。
+无法联网或拿不到完整项目时，直接给她上面的 ZIP 链接，请她把下载的原始 ZIP 发给你。不会处理文件时，先帮她用离线成品，说明能力限制。切勿凭文字重写简化版，也不要把试抽页当成正式应用。
+
+【第一句话就让她知道怎么开始】
+
+若不知道她的设备，可以直接说：
+「我带你打开这只罐子。收藏、抽牌、写日记，直接用就好，不用注册或买 API。想让模型帮你挑灵感时，才要接一个模型服务，可能收费。你现在用手机还是电脑？」
+
+若已知道设备或能看到文件，跳过这个问题。比如已经拿到解压后的 Windows 版，就说：
+「打开文件夹里的 Kink-Jar.html，看到『这是谁的罐子？』就对了。昵称可以先跳过。普通玩法不用 API，想用智能推荐时我再陪你接。」
+
+不要把下面的内容一次性发给她，不先讲架构、接口、模型参数。她说「不知道」「你来吧」时走免费离线路线。她已经明确要接智能推荐、酒馆或小手机，就直接走对应路线。你是编程助手，负责教学和适配，不扮演她的 AI 伴侣。
+
+【先找到正确的罐子】
+
+• 有本地包：优先使用随附版本。能操作文件就自行检查和解压到新目录，找到 Kink-Jar.html，给她可点击的本地路径。只有这份 TXT 也可以开始教学。不要谎称看到了她的设备或文件。
+• 只有 TXT、想直接玩：先按文件开头取官方版本，帮她找到或下载 Kink-Jar.html。电脑可双击打开。手机版先确认系统能否运行本地网页。
+• 电脑：先解压 ZIP，保留在固定文件夹，用浏览器打开 Kink-Jar.html。手机：根据实际系统教她在文件管理器解压，用能运行本地 HTML 的浏览器打开。若看到代码、白屏或按钮无反应，先确认是不是 GitHub 文件页或聊天工具的预览页。必要时问一句「你现在屏幕上写着什么？」不要让她发含私聊的整屏截图。系统不支持时提供电脑入口或协助适配，不擅自上传网站。
+• 入口辨认：Kink-Jar.html 是应用。Sampler.html 只试抽。Kink-Jar.txt 是你正在读的应用外教程。应用内的小纸条是给 AI 伴侣的，不能夹带教程、代码或 GitHub 链接。
+
+【陪她第一次玩，走到能亲手试一次为止】
+
+按她当前看到的画面选下一步。能自行验证的先验证。需要她点击时，每次只说点哪里、应该看到什么，等她反馈再继续。她要求一次讲完时再给短清单。
+1. 看到「这是谁的罐子？」就填昵称点「打开罐子」，也可点「暂时跳过」。已经进首页不用重来。
+2. 在「第一封邀请函」点「开启假面舞会」，翻开「主题」牌。让她自己选舞厅或露台。跟着按钮走到「收藏假面舞会」，这一步会保存示例，先让她决定要不要。跳过导览也可以从 Play → 从模板开始 · 假面舞会 找回来。
+3. 想用自己的点子就去 Play → 新增收藏 → 场景，只写「雨天书店」这样的标题就能保存。回「灵感罐」点场景牌，翻开看看。抽不到牌时先确认这个类别里有收藏。
+4. 想和伴侣互动就去「陪伴」，选择已收藏的预设或勾选元素，点「预览纸条」。普通模式由她自己决定是否复制给伴侣。看到能使用的纸条就算第一轮完成，不要求她把内容发给你。
+5. 这时再问一句「想先这样玩，还是想让模型帮忙挑，或者让伴侣悄悄收到惊喜？」只解释她感兴趣的部分。提醒收藏在当前浏览器本地保存且未加密。换文件路径、换设备、换入口或清理浏览器前，在「设置 → 本机备份」导出。恢复会替换目标数据。个人备份不要给编程助手。
+
+【她问 API 时，用人话说清楚】
+
+「API 就是让罐子请一个模型帮忙挑选灵感的接口。你可以继续免费用普通功能。想体验智能推荐，我们先看你正在用的工具能不能提供模型接口，不用急着买。」
+• 本地演示：有「智能陪伴」的版本，先勾选候选，再展开「智能陪伴」，填「刚才聊到露台」，点「演示一次」。这只用关键词试选，不调用真实模型。没看到这个入口，先核对是否打开了旧版或试抽页。
+• 真实推荐：需要可用的模型 API。先问她有没有现成的服务或本地模型。聊天会员不一定包含 API 额度。无需强制选择某个品牌或另外购买。云服务可能按次或用量收费，本机模型也需要运行相应服务。没有接口且不想配置，停在普通版或演示版就好。
+• 若她愿意接：你负责核对所选服务的官方说明、接口兼容性、费用、设备和运行环境。独立版需要支持 Chat Completions 的完整接口地址、模型名和按需使用的密钥。读「开始使用.md」与 ADAPTERS.md，检查 Node.js 22+，在电脑上协助启动 bridge.cjs 或使用包内启动脚本。给出当前设备的具体操作。让她只在本机受信任的输入框输入密钥，不要贴进聊天、截屏、写入网页或提交到 Git。服务启动后在同一台电脑打开 http://127.0.0.1:48217/ ，直接打开 HTML 仍是演示。两种入口的存储可能分开。
+• 调用前先让她看服务地址、模型和将发送的内容。说明候选标题和正文、主题、感受、挑选偏好、手填上下文会交给模型；额外勾选才附偏好摘录，日记不自动发送。先用虚构内容，在她同意可能产生费用后试「推荐一次」。不成功先查服务状态、地址、模型和格式，不让她反复付费重试。
+• 想要惊喜：只接 API 能帮忙挑选，不能自动读其他软件的私聊或递送。还要适配具体酒馆或 AI 小手机。先问应用名称和版本，再核对其实际支持。独立版普通限时模式离开陪伴页即停；惊喜模式需宿主持续运行，授权后最长四小时，伴侣在下一次正常回复时获得灵感，不保证采用，也不会凭空主动发信。
+
+【需要安装或改造时，按下列步骤继续】
+
+先读 README.md、开始使用.md、ADAPTERS.md、LICENSE.md 和 AGENTS.md。真实推荐需配置模型 API，接入惊喜模式另需宿主配合。
+
+【适配酒馆 / AI 小手机时，请实际接通惊喜模式】
+用户需要惊喜时，交付目标是“一次授权，后台按变化选灵感，下一次真实回复自然带出”。先核实目标应用名称、版本、可用插件机制、常驻能力和私聊身份。请阅读 SURPRISE.md，复用 surprise.js。在宿主常驻层实现读当前私聊、调用用户指定的推荐模型、给下一轮生成加入一次性私密上下文。不要叫用户逐条复制，不要模拟用户说话，不要把纸条写进聊天历史。三项分别授权，限定当前一对一、角色、对话、候选和有效期。不支持某一步时明确指出，不能用普通消息代替。伴侣在无人发话时主动开聊需另行询问，不能默认启用。
+验收必须用虚构数据，逐项测试换角色、停用、到期、无新对话、仅用一次、失败不重试同一条，以及离开罐子界面后的真实宿主行为。标注能否在关闭宿主后工作。不要把模拟结果当成已对接。
+
+修改请在取得的完整项目副本里进行，保留用户现有的定制和存档。
+
+保留 ANXI 署名、许可、插画、双语、原版玩法和 KinkJar-1 备份兼容性。先备份旧数据，在单独副本工作。请自己核对目标平台的真实能力和官方接口，执行适配和测试。除非用户明确授权，不要公开部署、读聊天、对外发信或触发付费操作。不要索要聊天导出、私人备份或 API 密钥。需要密钥时请用户仅在本机输入。
+
+应用内的第一张纸条、详情邀请、补充请求、试抽、陪伴结果都写给 AI 伴侣。里面不得夹带仓库地址、编程任务、接口文档、鉴权信息、推荐理由或隐藏上下文。推荐模型只筛选，伴侣决定如何回应。技术说明只在应用外保留。
+
+交付前运行 node build.cjs，检查 index.html、Kink-Jar.html 和可选本机服务。说明实际源码来源、改动文件、验证过的功能和未接通的部分。未试过真实 API 或平台时不得声称已接通。
+
+For coding assistants: When given only this file, guide the user through a first session in their language. Ask one question at a time, beginning with their device if unknown. Help them open Kink-Jar.html and try a saved idea. No API is needed for offline use. Real recommendations require a model API and may cost money. Keep credentials local. Automatic delivery also requires host integration and consent. Read SURPRISE.md before adapting the supplied project. Fetch the latest official main branch yourself using the Git or ZIP link above. If offline, ask for that source ZIP. Do not overwrite user modifications or rebuild from scratch.
+
+Kink Jar by ANXI · ANXI / Codex · Updated onboarding for first-time users, optional API setup and host integration.
+
+# Kink Jar · 个人非商业许可 1.0
+Kink Jar by ANXI · © 2026 ANXI
+
+个人可免费使用和修改。未经权利人另行书面许可，禁止商用。非商业二次分发须保留原作者 ANXI 的署名、来源和本许可全文。无需在私人使用界面添加水印。
+
+## 许可范围
+
+1. 仅就授权人有权许可的代码、文案与美术授予下列权限。第三方材料依原许可，用户自行输入的收藏、角色资料和日记不在本许可范围。适用法律允许的使用不受限制。
+2. 允许个人免费使用、复制、学习、备份、翻译和修改。允许非商业再分发原版及修改版，须随附完整许可，在下载页或随附说明中注明原作者、作品名、原始发布页链接（无固定链接时注明首发平台和原发布账号）。修改版另标注修改者、改动概要与日期，不得冒充原作者、官方版本或暗示获得背书。接收者仅就原作享有本许可授予的权限。
+3. 未获权利人另行书面授权，不得将受保护的原作或修改版出售、出租、付费代部署、打包为付费会员权益、用于广告变现或商业引流。拟收费或用途不明确时，请通过原发布账号联系 ANXI。个人为自己使用而支付平台积分或通用开发工具订阅费不视为销售本应用。
+4. 本许可不限制适用的平台条款已经授予的权利，包括 GitHub 公开仓库在平台内的查看和派生（Fork）。经 Kindroid 应用库取得的副本，平台条款已授予的权利保持有效，包括在平台自用范围内复制、运行和修改的权利。本许可不撤回或限制这些权利。平台允许的操作仍须遵守平台规则。
+5. 未明确授予的权利由相应权利人保留。按现状提供，在法律允许范围内不保证兼容性、持续可用性或特定效果。发布修改版前请移除私人数据和凭据。
+
+## English · Personal, non-commercial licence 1.0
+Kink Jar by ANXI · © 2026 ANXI
+
+Free for personal use and modification. Commercial use requires separate written permission. Non-commercial redistribution requires credit to ANXI, the original source and this full licence. No watermark is required in private use.
+
+1. This licence covers only code, writing and artwork the licensor has the right to license. Third-party materials retain their own terms. Personal entries, character profiles and diaries are excluded. Statutory rights remain unaffected.
+2. Individuals may use, copy, study, back up, translate and modify the work privately without charge. Non-commercial redistribution of originals and adaptations is permitted with this entire licence and credit to the original author ANXI, title and original publication URL (or the original platform and publisher account where no stable URL exists) on the download page or in accompanying documentation. Identify the modifier, changes and date. Do not claim original authorship or imply endorsement. Recipients receive the same permissions for the original work.
+3. Separate written permission is required for commercial exploitation of the covered work or adaptations, including sale, rental, paid deployment, subscription bundling, ad monetization or commercial lead generation. Contact ANXI through the original publishing account if unsure. Paying for personal platform credits or general development tools does not itself constitute selling this app.
+4. Existing platform rights remain intact, including viewing and forking a public repository on GitHub. Rights granted under Kindroid’s terms remain intact, including copying, running and changing a copy for one's own use of the service. Platform rules still apply.
+5. Other rights are reserved to their holders. Provided as is, without warranties of compatibility, continuous availability or results to the extent permitted by law. Remove personal data and credentials before redistribution.

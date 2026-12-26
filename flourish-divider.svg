@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 60" fill="none">
+  <defs>
+    <linearGradient id="rule" x1="0" x2="1200" y1="30" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9B3BF" stop-opacity="0"/>
+      <stop offset=".12" stop-color="#D9B3BF"/>
+      <stop offset=".44" stop-color="#C995A7"/>
+      <stop offset=".5" stop-color="#E6C9D1"/>
+      <stop offset=".56" stop-color="#C995A7"/>
+      <stop offset=".88" stop-color="#D9B3BF"/>
+      <stop offset="1" stop-color="#D9B3BF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 30H548M652 30H1200" stroke="url(#rule)" stroke-width="1.4"/>
+  <path d="M600 5C596 17 589 26 579 30C589 34 596 43 600 55C604 43 611 34 621 30C611 26 604 17 600 5Z" fill="#FFF8F7" stroke="#60394A" stroke-width="2"/>
+  <path d="M600 16C597 22 593 27 587 30C593 33 597 38 600 44C603 38 607 33 613 30C607 27 603 22 600 16Z" stroke="#B7788E" stroke-width="1.2"/>
+  <path d="M495 24C492 27 489 29 485 30C489 31 492 33 495 36C498 33 501 31 505 30C501 29 498 27 495 24Z" fill="#C88AA0"/>
+  <path d="M705 24C702 27 699 29 695 30C699 31 702 33 705 36C708 33 711 31 715 30C711 29 708 27 705 24Z" fill="#C88AA0"/>
+  <circle cx="540" cy="30" r="2.3" fill="#D1A0AF"/>
+  <circle cx="660" cy="30" r="2.3" fill="#D1A0AF"/>
+  <circle cx="455" cy="30" r="1.6" fill="#D9B3BF"/>
+  <circle cx="745" cy="30" r="1.6" fill="#D9B3BF"/>
+</svg>
